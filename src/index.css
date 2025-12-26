@@ -1,0 +1,168 @@
+/* src/index.css */
+:root {
+  --primary-color: #4facfe;
+  --primary-gradient: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
+  --secondary-color: #6c757d;
+  --danger-color: #ff4d4f;
+  --bg-color: #f8f9fa; /* Light gray/lavender background */
+  --card-bg: #ffffff;
+  --text-color: #333333;
+  --border-radius: 12px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+/* The Main White Card Container */
+.app-container {
+  background-color: var(--card-bg);
+  width: 900px;
+  min-height: 600px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  padding: 30px;
+  margin-bottom: 50px;
+}
+
+/* Header Styling */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f0f4ff;
+  padding: 15px 20px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-box {
+  width: 40px;
+  height: 40px;
+  background: var(--primary-gradient);
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4facfe;
+  font-weight: 600;
+  margin-left: 20px;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Form Styling */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #eee;
+  background-color: #fcfcfc;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box; /* Ensures padding doesn't break width */
+  transition: border-color 0.2s;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  background-color: white;
+}
+
+/* Table Styling */
+.book-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.book-table th {
+  text-align: left;
+  padding: 15px 10px;
+  color: #888;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  border-bottom: 1px solid #eee;
+}
+
+.book-table td {
+  padding: 15px 10px;
+  border-bottom: 1px solid #f9f9f9;
+  font-size: 0.95rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-primary {
+  background: var(--primary-gradient);
+  color: white;
+}
+
+.btn-danger {
+  background-color: var(--danger-color);
+  color: white;
+  margin-left: 8px;
+}
+
+.btn-edit {
+  background-color: white;
+  border: 1px solid #ddd;
+  color: #555;
+}
+
+.btn-cancel {
+  background: none;
+  color: #888;
+  margin-left: 10px;
+}
+
+.btn-cancel:hover {
+  color: #333;
+}
